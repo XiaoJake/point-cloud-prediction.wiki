@@ -1,0 +1,3 @@
+这篇工作实现了利用过去多帧LiDAR观测对未来原始点云进行预测。其使用 三维卷积神经网络来联合编码空间和时间信息。该方法采用一种新的基于连接范围图像的时空四维描述作为输入。其可以联合估计未来范围图像和对应每个三维点的分数，用以确定多个未来时间步长的三维点的稳定度。该方法通过使用跳跃连 接和球形填充的水平一致性来获取环境的结构细节，并提供比其他基准方法更准确的未来点云预测。
+
+https://mp.weixin.qq.com/s?__biz=MzIxOTczOTM4NA==&mid=2247533370&idx=1&sn=975ab603620b7b371498072e69600152&chksm=97d4a6ada0a32fbbc782071aab51b229a68c7cc0e15d35d18873ae5a1dd483baa8ed59ed3b9a&mpshare=1&scene=1&srcid=1202xMDZRN81lG7D143Z7Hll&sharer_sharetime=1638423895276&sharer_shareid=040ce859203a3ad6dcf8281210787564&version=3.1.20.6008&platform=win#rd
